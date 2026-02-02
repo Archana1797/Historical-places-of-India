@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Historical Places of India</title>
+	<style>
+		body{
+			margin: 0;
+			padding: 0;
+			background: antiquewhite;
+		}
+		.container{
+    position: relative;
+    padding: 20px 0;
+}
+
+
+.navbar{
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: auto;
+    padding: 70px 50px;
+    z-index: 1;
+}
+
+.navbar::before{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url('bg.jpg') no-repeat center;
+    background-size: cover;
+    filter: blur(0.1px);
+    z-index: -2;
+}
+
+.navbar::after{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.4);
+    z-index: -1;
+    border-radius:10px;
+}
+
+
+.navbar ul{
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar ul li{
+    margin: 0 20px;
+}
+
+.navbar li a{
+    text-decoration: none;
+    color: ghostwhite;
+    font-weight: bold;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.navbar li a:hover{
+    color: gold;
+}
+
+.main-content{
+    display: flex;
+    max-width: 1200px;
+    margin: 40px auto;
+    gap: 30px;
+    align-items: center;
+}
+
+.image-section img{
+    width: 350px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+}
+
+
+.text-section{
+    flex: 1;
+}
+
+.text-section h2{
+    color: darkorange;
+    margin-bottom: 15px;
+}
+
+.text-section p{
+    font-size: 16px;
+    line-height: 1.6;
+    color: #333;
+}
+.container-card{
+			display: flex;
+			flex-wrap: wrap;
+
+		}
+	.card{
+		margin: 10px;
+		height: 350px;
+		width: 203px;
+		background-color: #666666;
+		padding: 9px;
+		border-radius: 8px;
+		box-shadow: 5px 5px 6px black;
+	}
+	button{
+		background-color: darkgrey;
+		border-radius: 5px;
+		float: right;
+		border: 1px none;
+	}
+	button a{
+		padding: 3px;
+		color: black;
+		font-size: 16px;
+		text-decoration: none;
+
+	}
+	.card:hover{
+		transform: scale(1.1);
+	}
+	.footer{
+    background-color: #333333;
+    color: ghostwhite;        
+    text-align: center;
+    padding: 20px 0;
+    font-size: 14px;
+    margin-top: 40px;
+    border-top: 3px solid goldenrod;
+}
+.footer a{
+    color: gold;
+    text-decoration: none;
+}
+@media (max-width: 768px){
+  .main-content{
+    flex-direction: column;
+    padding: 10px;
+  }
+
+  .image-section img{
+    width: 100%;
+    height: auto;
+  }
+
+  .navbar{
+    flex-direction: column;
+    padding: 30px 20px;
+    text-align: center;
+  }
+
+  .navbar ul{
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .container-card{
+    justify-content: center;
+  }
+
+  .card{
+    width: 90%;
+  }
+}
+	</style>
+
+</head>
+<body>
+<div class="container">
+  <div class="navbar">
+    <div class="heading" style="display:flex; align-items:center;">
+      <h2 style="margin:0; color:white;">HISTORICAL PLACES OF INDIA</h2>
+    </div>
+
+    <ul>
+      <li><a href="https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_India">Home</a></li>
+      <li><a href="https://greenwoodhigh.edu.in/20-must-visit-historical-places-in-india/">About</a></li>
+      <li><a href="https://chrysalishigh.com/blog/student-corner/25-must-visit-historical-places-in-india/">Places</a></li>
+      <li><a href="https://www.pexels.com/search/india%20historical%20site/">Gallery</a></li>
+    </ul>
+  </div>
+</div>
+<div class="main-content">
+  
+  <div class="image-section">
+    <img src="historical.jpg" alt="In India">
+  </div>
+
+  <div class="text-section">
+    <h2>In India</h2>
+    <p>
+      India is a land of rich cultural heritage and diverse history, home to some of the world's most magnificent historical places. These landmarks range from ancient rock-cut caves like Ajanta and Ellora to the grand Mughal architecture of the Taj Mahal and the Red Fort. Each monument tells a unique story of the powerful dynasties, such as the Mauryas, Mughals, and Rajputs, who shaped the nation’s identity through their artistic brilliance and engineering skills. Beyond being architectural marvels, these sites—many of which are UNESCO World Heritage Sites—serve as vital windows into India's past civilizations, traditions, and spiritual evolution. 
+Key Historical Regions & Sites:
+North India: Known for the Taj Mahal in Agra, the towering Qutub Minar in Delhi, and the massive forts of Rajasthan.
+South India: Famous for the ancient ruins of Hampi and the majestic Meenakshi Temple in Madurai.
+Central & West India: Home to the intricately carved Khajuraho Temples and the Buddhist stupas at Sanchi.
+    </p>
+  </div>
+</div>
+<div class="container-card">
+	<div class="card">
+		<div class="card-image">
+		<img src="tajmahal.jpg" height="150px" width="200px">
+	</div>
+	<h2>Taj Mahal</h2>
+	<p> The Taj Mahal is a 17th-century ivory-white marble mausoleum located on the south bank of the Yamuna River in Agra, Uttar Pradesh. </p>
+	<button><a href="https://en.wikipedia.org/wiki/Taj_Mahal"> See More</a></button>
+</div>
+<div class="card">
+		<div class="card-image">
+		<img src="redfort.jpg" height="150px" width="200px">
+	</div>
+	<h2>Redfort</h2>
+	<p> The Red Fort (Lal Qila) is a historic 17th-century Mughal fortification in Delhi, commissioned by Emperor Shah Jahan in 1639. </p>
+	<button><a href="https://en.wikipedia.org/wiki/Red_Fort"> See More</a></button>
+</div>
+<div class="card">
+		<div class="card-image">
+		<img src="qutub.jpg" height="150px" width="200px">
+	</div>
+	<h2>Qutub Minar</h2>
+	<p> The Qutub Minar is the tallest brick minaret in the world, standing at 72.5 metres (237.8 feet). Located in the Mehrauli area of South Delhi. </p>
+	<button><a href="https://en.wikipedia.org/wiki/Qutb_Minar"> See More</a></button>
+</div>
+<div class="card">
+		<div class="card-image">
+		<img src="braghadishwara.jpg" height="150px" width="200px">
+	</div>
+	<h2>Brihadeeswarar Temple</h2>
+	<p> The Brihadeeswarar Temple, also known as the Thanjavur Big Temple or Peruvudaiyar Kovil, is a 1,000-year-old architectural masterpiece. </p>
+	<button><a href="https://en.wikipedia.org/wiki/Brihadisvara_Temple"> See More</a></button>
+</div>
+<div class="card">
+		<div class="card-image">
+		<img src="hambi.jpg" height="150px" width="200px">
+	</div>
+	<h2>Hampi</h2>
+	<p> Hampi,once the capital of the powerful Vijayanagara Empire, is a vast UNESCO World Heritage Site in Karnataka. Its landscape is famously dotted with dramatic granite boulders.  </p>
+	<button><a href="https://en.wikipedia.org/wiki/Hampi_(town)"> See More</a></button>
+</div>
+<div class="card">
+		<div class="card-image">
+		<img src="ajanta.jpg" height="150px" width="200px">
+	</div>
+	<h2>Ajanta & Ellora Caves</h2>
+	<p> The Ajanta and Ellora Caves are UNESCO World Heritage Sites located near Chhatrapati Sambhajinagar (formerly Aurangabad) in Maharashtra. </p>
+	<button><a href="https://en.wikipedia.org/wiki/Ajanta_Caves"> See More</a></button>
+</div>
+<div class="card">
+		<div class="card-image">
+		<img src="gateway.jpg" height="150px" width="200px">
+	</div>
+	<h2>Gateway of India</h2>
+	<p> The Gateway of India is Mumbai's most iconic landmark, an Indo-Saracenic arch monument completed in 1924 to commemorate the 1911 visit of King George V and Queen Mary.  </p>
+	<button><a href="https://en.wikipedia.org/wiki/Gateway_of_India"> See More</a></button>
+</div>
+</div>
+<hr>
+<footer class="footer">
+	<p>&copy; 2026 Historical Places of India.All Rights Reserved.</p>
+</footer>
+</body>
+</html>
